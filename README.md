@@ -35,7 +35,7 @@ My academic background includes research in **adversarial machine learning**, **
 
 ## Professional Experience
 
-### AI Research Engineer — HNextITS / Next ITS
+### AI Research Engineer — NextITS
 *Apr 2025 – Present · Seoul, South Korea*
 
 - Conducting R&D in **Quantum Machine Learning** and **Quantum-AI systems**.
